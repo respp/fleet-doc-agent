@@ -1,0 +1,50 @@
+{
+  "trucks": [
+    {"id": "TRK-101", "plate": "TX 4KD-221", "carrier": "Lone Oak Freight"},
+    {"id": "TRK-102", "plate": "TX 7PL-903", "carrier": "Lone Oak Freight"},
+    {"id": "TRK-104", "plate": "OK 2RB-118", "carrier": "Red River Haulers"},
+    {"id": "TRK-105", "plate": "OK 9MM-450", "carrier": "Red River Haulers"}
+  ],
+  "documents": [
+    {"id": "INS-2025-0412", "type": "inspection", "truck_id": "TRK-101", "date": "2025-04-12",
+     "title": "Level 2 roadside inspection, I-35 Waco",
+     "violations": []},
+    {"id": "INS-2025-0718", "type": "inspection", "truck_id": "TRK-101", "date": "2025-07-18",
+     "title": "Level 1 roadside inspection, I-20 Abilene",
+     "violations": [
+       {"code": "393.9(a)", "description": "Inoperable lamp, rear clearance", "out_of_service": false, "closed_on": "2025-07-21"}
+     ]},
+    {"id": "INS-2025-0603", "type": "inspection", "truck_id": "TRK-104", "date": "2025-06-03",
+     "title": "Level 1 roadside inspection, US-69 McAlester",
+     "violations": [
+       {"code": "396.3(a)(1)", "description": "Brakes out of adjustment, axle 3", "out_of_service": true, "closed_on": null},
+       {"code": "393.75(c)", "description": "Tire tread depth under 2/32 inch", "out_of_service": false, "closed_on": null}
+     ]},
+    {"id": "INS-2025-0822", "type": "inspection", "truck_id": "TRK-105", "date": "2025-08-22",
+     "title": "Level 3 driver inspection, I-40 Oklahoma City",
+     "violations": []},
+    {"id": "REG-2025-101", "type": "registration", "truck_id": "TRK-101", "date": "2025-01-15",
+     "title": "Apportioned registration (IRP) cab card", "expires_on": "2026-01-31"},
+    {"id": "REG-2025-104", "type": "registration", "truck_id": "TRK-104", "date": "2024-11-02",
+     "title": "Apportioned registration (IRP) cab card", "expires_on": "2025-11-30"},
+    {"id": "TOL-2025-08-102", "type": "toll_statement", "truck_id": "TRK-102", "date": "2025-08-31",
+     "title": "Toll statement, August 2025",
+     "transactions": [
+       {"date": "2025-08-04", "plaza": "Sam Rayburn Tollway, Plaza 12", "amount_usd": 18.40},
+       {"date": "2025-08-11", "plaza": "Turner Turnpike, Stroud", "amount_usd": 36.75},
+       {"date": "2025-08-19", "plaza": "Turner Turnpike, Stroud", "amount_usd": 36.75},
+       {"date": "2025-08-27", "plaza": "Chisholm Trail Parkway, Plaza 3", "amount_usd": 9.10}
+     ]},
+    {"id": "TOL-2025-09-102", "type": "toll_statement", "truck_id": "TRK-102", "date": "2025-09-30",
+     "title": "Toll statement, September 2025",
+     "transactions": [
+       {"date": "2025-09-09", "plaza": "Turner Turnpike, Stroud", "amount_usd": 36.75}
+     ]},
+    {"id": "TOL-2025-08-104", "type": "toll_statement", "truck_id": "TRK-104", "date": "2025-08-31",
+     "title": "Toll statement, August 2025",
+     "transactions": [
+       {"date": "2025-08-06", "plaza": "Cimarron Turnpike, Plaza 2", "amount_usd": 22.50},
+       {"date": "2025-08-06", "plaza": "Cimarron Turnpike, Plaza 2", "amount_usd": 22.50}
+     ]}
+  ]
+}
