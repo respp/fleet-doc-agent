@@ -10,7 +10,7 @@ import time
 from dataclasses import asdict, dataclass, field
 from typing import Any, Protocol
 
-from fleetdoc.models import CallResult, cost_usd
+from fleetdoc.models import AllModelsFailed, CallResult, cost_usd
 from fleetdoc.tools import ToolOutput
 
 SYSTEM_PROMPT = """You answer questions from a fleet compliance team about their trucks.
@@ -65,6 +65,10 @@ class Agent:
         started = time.perf_counter()
         try:
             await self._loop(question, record)
+        except AllModelsFailed as exc:
+            # Keep what earlier turns already spent: those tokens were billed.
+            record.failures.extend(exc.failures)
+            record.error = "all_models_failed"
         finally:
             record.latency_ms = int((time.perf_counter() - started) * 1000)
         return record
