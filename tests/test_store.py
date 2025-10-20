@@ -9,7 +9,7 @@ def store() -> DocumentStore:
 
 
 def test_toll_spend_sums_in_decimal(store):
-    # 18.40 + 36.75 + 36.75 + 9.10; float addition gives 100.99999999999999.
+    # 18.40 + 36.75 + 36.75 + 9.10, returned as text with two decimals.
     out = store.toll_spend("TRK-102", "2025-08-01", "2025-08-31")
     assert out == {**out, "transactions": 4, "total_usd": "101.00"}
 

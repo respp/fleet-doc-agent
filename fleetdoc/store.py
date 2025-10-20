@@ -97,7 +97,7 @@ class DocumentStore:
                 continue
             for tx in doc["transactions"]:
                 if first <= date.fromisoformat(tx["date"]) <= last:
-                    # Decimal from str: 36.75 * 3 has to be 110.25, not 110.24999.
+                    # Decimal from str, never float, so money adds up exactly.
                     total += Decimal(str(tx["amount_usd"]))
                     count += 1
         return {

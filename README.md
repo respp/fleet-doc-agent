@@ -96,8 +96,9 @@ raised at once. Every retry is written to the run record and to `/stats`.
 with the table in `models.py`. When every model fails mid-run, the tokens the
 earlier turns already used stay in the record.
 
-**Money in `Decimal`.** Toll amounts are summed as `Decimal`, so August for
-TRK-102 is `101.00` and not `100.99999999999999`.
+**Money in `Decimal`.** Toll amounts are summed as `Decimal` and returned as a
+string with two decimals (`"101.00"`), so the answer can quote the exact amount
+and no float rounding gets near it.
 
 ## Not done yet
 
